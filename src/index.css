@@ -1,0 +1,394 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Fustat:wght@200..800&display=swap');
+
+@font-face {
+  font-family: 'Nohemi';
+  src: url('/fonts/Nohemi-Thin-BF6438cc5896c67.ttf') format('truetype');
+  font-weight: 100;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Nohemi';
+  src: url('/fonts/Nohemi-ExtraLight-BF6438cc58a2634.ttf') format('truetype');
+  font-weight: 200;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Nohemi';
+  src: url('/fonts/Nohemi-Light-BF6438cc5899919.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Nohemi';
+  src: url('/fonts/Nohemi-Regular-BF6438cc4d0e493.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Nohemi';
+  src: url('/fonts/Nohemi-Medium-BF6438cc5883899.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Nohemi';
+  src: url('/fonts/Nohemi-SemiBold-BF6438cc588a48a.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Nohemi';
+  src: url('/fonts/Nohemi-Bold-BF6438cc587b5b5.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Nohemi';
+  src: url('/fonts/Nohemi-ExtraBold-BF6438cc5881baf.ttf') format('truetype');
+  font-weight: 800;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Nohemi';
+  src: url('/fonts/Nohemi-Black-BF6438cc58744d4.ttf') format('truetype');
+  font-weight: 900;
+  font-style: normal;
+}
+
+*,
+*::after,
+*::before{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --Black-Black900: #414141;
+    --Primary-Primary500: #1DA077;
+    --Secondary-Secondary500: #C33241;
+    --Secondary-Secondary50: #F9EBEC;
+    
+}
+
+.container{
+    max-width: 100vw;
+    height: fit-content;      
+    
+}
+.title{
+    position: absolute;
+    top: 59px;
+    left: 409px;
+    font-family: Fustat;
+font-weight: 500;
+font-size: 32px;
+}
+
+.default{
+    position: relative;
+    top: 68.5px;
+    padding: 60px 80px;
+}
+
+.stats{
+  width: fit-content;
+    display: flex;
+    flex-direction: column;
+    margin-inline: auto;
+    gap: 48px;
+}
+
+.text{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    
+}
+
+.text .text-1{
+font-family: Outfit;
+font-weight: 400;
+font-size: 24px;
+color: var(--Black-Black900);
+}
+
+.text .text-2{
+font-family: Nohemi;
+font-weight: 700;
+font-size: 32px;
+line-height: 120%;
+}
+
+.text text{
+    color: var(--Primary-Primary500);
+}
+
+.card{
+  width: fit-content;
+    display: flex;
+    gap: 32px; 
+    transition: all 1000ms cubic-bezier(0.7, -0.4, 0.4, 1.4);
+    
+}
+
+.active{
+width: 592px;
+height: 461px;
+border-radius: 32px;
+background: var(--Secondary-Secondary500);
+position: relative;
+overflow: hidden;
+transition: all 1000ms cubic-bezier(0.7, -0.4, 0.4, 1.4);
+}
+
+.active .icons{
+opacity: 1;
+    
+    width: fit-content;
+    display: flex;
+    gap: 42px;
+    position: relative;
+    visibility: visible;    
+
+    transform: translateX(0px);
+    top: 126px;
+    left: 66px;    
+    transition: all 1000ms cubic-bezier(0.7, -0.4, 0.4, 1.4);
+}
+
+.active button{
+position: absolute;
+top: 40px;
+left: 393px;
+display: flex;
+gap: 8px;
+background: transparent;
+border: none;
+align-items: center;
+
+font-family: Outfit;
+font-weight: 600;
+font-size: 18px;
+text-align: center;
+color: var(--Secondary-Secondary50);
+transition: all 1000ms cubic-bezier(0.7, -0.4, 0.4, 1.4);
+}
+
+.active .info {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 24px;
+    z-index: 2;
+    bottom: 40px;
+    transition: all 1000ms cubic-bezier(0.7, -0.4, 0.4, 1.4);
+}
+
+.active .info .number{
+  position: relative;
+  display: inline-block;
+width: auto;
+height: 138px;
+font-family: Nohemi;
+font-weight: 700;
+font-size: 150px;
+line-height: 120%;
+text-align: center;
+color: var(--Secondary-Secondary50);
+transition: all 1000ms cubic-bezier(0.7, -0.4, 0.4, 1.4);
+}
+
+.active .plus{
+position: absolute;
+width: 34px;
+height: 77px;
+top: -20px;
+right: -15px;
+font-family: Nohemi;
+font-weight: 700;
+font-style: Bold;
+font-size: 64px;
+line-height: 120%;
+text-align: center;
+color: #FFFFFF;
+transition: all 1000ms cubic-bezier(0.7, -0.4, 0.4, 1.4);
+}
+
+.active .info .text-2{
+    min-width: 218px;
+    max-width: fit-content;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-block: auto;
+    transform: rotate(0deg);
+    transition: all 1000ms cubic-bezier(0.7, -0.4, 0.4, 1.4);
+}
+
+.active .info .text-2>div:first-child{
+font-family: Outfit;
+font-weight: 700;
+font-size: 32px;
+text-align: start;
+white-space: nowrap;
+color: var(--Secondary-Secondary50);
+transition: all 1000ms cubic-bezier(0.7, -0.4, 0.4, 1.4);
+}
+
+.active .info .text-2>div:nth-child(2){
+font-family: Outfit;
+font-weight: 400;
+font-size: 18px;
+white-space: nowrap;
+color: var(--Secondary-Secondary50);
+transition: all 1000ms cubic-bezier(0.7, -0.4, 0.4, 1.4);
+}
+
+.active .ellipse-6{
+width: 15px;
+height: 15px;
+position: absolute;
+top: 453px;
+left: -8px;
+border-radius: 50%;
+background: var(--Secondary-Secondary50);
+transition: all 1000ms cubic-bezier(0.7, -0.4, 0.4, 1.4);
+}
+
+.default-active{
+  width: 280px;
+  overflow: hidden;
+  transition: all 1000ms cubic-bezier(0.7, -0.4, 0.4, 1.4);
+}
+
+.default-active .icons,.default-active button{
+ 
+  opacity: 0;
+    pointer-events: none;
+    visibility: hidden;      
+    transform: translateX(-400px);
+    transition: all 1000ms cubic-bezier(0.7, -0.4, 0.4, 1.4);
+}
+
+.default-info{
+  display: flex;
+  flex-direction: column-reverse;
+  position: absolute;
+  left: 35.5px;
+  bottom: 2px;
+  width: 209px;
+  height: 422px;
+  gap: 24px;
+  z-index: 2;
+  transition: all 1000ms cubic-bezier(0.7, -0.4, 0.4, 1.4);
+}
+
+.default-info .number{
+position: relative;
+display: inline-block;
+width: auto;
+height: 180px;
+font-family: Nohemi;
+font-weight: 700;
+font-size: 150px;
+line-height: 120%;
+text-align: center;
+color: var(--Secondary-Secondary500);
+transition: all 1000ms cubic-bezier(0.7, -0.4, 0.4, 1.4);
+}
+
+.default-active .plus{
+position: absolute;
+width: 34px;
+height: 77px;
+top: -18px;
+right: -17px;
+font-family: Nohemi;
+font-weight: 700;
+font-style: Bold;
+font-size: 64px;
+line-height: 120%;
+text-align: center;
+color: var(--Secondary-Secondary500);
+transition: all 1000ms cubic-bezier(0.7, -0.4, 0.4, 1.4);
+}
+
+.default-text-2{
+width: 218px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-block: auto;
+    transform: rotate(-90deg);
+    transition: all 1000ms cubic-bezier(0.7, -0.4, 0.4, 1.4);
+}
+
+.default-info .text-2{
+width: 218px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-block: auto;
+    transform: rotate(-90deg);
+    transition: all 1000ms cubic-bezier(0.7, -0.4, 0.4, 1.4);
+}
+
+.default-text-2>div:first-child{
+font-family: Outfit;
+font-weight: 700;
+font-size: 32px;
+text-align: start;
+color: var(--Secondary-Secondary500);
+transition: all 1000ms cubic-bezier(0.7, -0.4, 0.4, 1.4);
+}
+
+.default-text-2>div:nth-child(2){
+font-family: Outfit;
+font-weight: 400;
+font-size: 18px;
+white-space: nowrap;
+color: var(--Secondary-Secondary500);
+transition: all 1000ms cubic-bezier(0.7, -0.4, 0.4, 1.4);
+}
+
+.default-info .text-2>div:first-child{
+font-family: Outfit;
+font-weight: 700;
+font-size: 32px;
+text-align: start;
+color: var(--Secondary-Secondary500);
+transition: all 1000ms cubic-bezier(0.7, -0.4, 0.4, 1.4);
+}
+
+.default-info .text-2>div:nth-child(2){
+font-family: Outfit;
+font-weight: 400;
+font-size: 18px;
+white-space: nowrap;
+color: var(--Secondary-Secondary500);
+transition: all 1000ms cubic-bezier(0.7, -0.4, 0.4, 1.4);
+}
+
+.default-active .default-ellipse-6 {
+width: 596px;
+height: 596px;
+position: absolute;
+top: -71px;
+left: -122px;
+border-radius: 50%;
+background: var(--Secondary-Secondary50);
+transition: all 1000ms cubic-bezier(0.7, -0.4, 0.4, 1.4);
+}
+
